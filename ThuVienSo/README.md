@@ -1,6 +1,6 @@
-# Thư viện số – Hệ thống quản lý thư viện trực tuyến (Nhóm 3)
+# Thư viện số – Hệ thống quản lý thư viện trực tuyến
 
-PHP + MySQL (PDO) + Tailwind CSS (đã build sẵn, không cần internet hay Node).
+PHP + MySQL (PDO) + Tailwind
 
 ## Cài đặt (XAMPP / Laragon)
 
