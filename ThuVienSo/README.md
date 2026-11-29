@@ -14,8 +14,8 @@ PHP + MySQL (PDO) + Tailwind
 
 | Vai trò | Email | Mật khẩu |
 |---|---|---|
-| Quản trị viên | admin@thuvien.vn | admin123 |
-| Độc giả | an@example.com, binh@example.com, cuong@example.com, dung@example.com, huy@example.com, lan@example.com, minh@example.com | 123456 |
+| Quản trị viên | admin@gmail.com | Admin@123 |
+| Độc giả | reader@gmail.com | Reader@123 |
 
 Dữ liệu mẫu: 8 đầu sách (33 cuốn), 7 độc giả, 5 yêu cầu đang chờ, 75.000 ₫ tiền phạt chưa thanh toán.
 Sách của Trần Thị Bình (Clean Code) đang quá hạn 6 ngày để thử chức năng phí phạt.
