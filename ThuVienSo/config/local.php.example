@@ -1,0 +1,10 @@
+<?php
+
+// Sao chép thành config/local.php và điền thông tin máy chủ thật.
+// KHÔNG dùng root + mật khẩu rỗng khi triển khai: hãy tạo user MySQL riêng cho ứng dụng.
+return [
+    "host" => "localhost",
+    "name" => "thu_vien_so",
+    "user" => "thuvien_app",
+    "pass" => "doi-mat-khau-manh-o-day",
+];
