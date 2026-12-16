@@ -1,0 +1,20 @@
+body.public {
+    font-family: "Open Sans", ui-sans-serif, system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: #2b3d5c;
+}
+.shelf {
+    background:
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.28), rgba(255, 255, 255, 0) 35%, rgba(0, 0, 0, 0.18)),
+        repeating-linear-gradient(90deg, #7a4b2a 0 22px, #b9854f 22px 40px, #3e6b5a 40px 58px, #d1ad58 58px 70px, #8e3b3b 70px 94px, #2f4a6d 94px 112px, #a86f3c 112px 130px);
+}
+.shelf-b {
+    background:
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0) 35%, rgba(0, 0, 0, 0.2)),
+        repeating-linear-gradient(90deg, #355c7d 0 26px, #c06c84 26px 40px, #f67280 40px 52px, #6c5b7b 52px 80px, #f8b195 80px 96px, #4a7c59 96px 118px);
+}
+.shelf-c {
+    background:
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0) 35%, rgba(0, 0, 0, 0.2)),
+        repeating-linear-gradient(90deg, #5d4037 0 20px, #8d6e63 20px 38px, #bcaaa4 38px 50px, #455a64 50px 78px, #cfa14e 78px 92px, #7b2d26 92px 120px);
+}
+.slide { transition: opacity 0.6s ease; }
